@@ -1,0 +1,12 @@
+﻿CSCI100,Introduction to Computer Science,,
+CSCI101,Introduction to Programming in C++,CSCI100
+CSCI200,Data Structures,CSCI101,CSCI210
+CSCI210,Software Design,CSCI200
+CSCI300,Introduction to Algorithms,CSCI210
+CSCI400,Capstone,CSCI300,CSCI450
+CSCI101,Duplicate Course,CSCI100
+MATH999,Bad[31mTitle
+CSCI500,Senior Seminar,CSCI500
+CSCI600
+,No Number
+BAD-NUM,Hyphen Course
